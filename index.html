@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Weather App</h1>
+      <div class="search-box">
+        <input id="SearchCity" type="text" placeholder="Enter city name..." />
+        <button id="btn">Search</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="weather-main">
+        <div class="left">
+          <h2 class="city">Kolkata</h2>
+          <h1 class="temp">26°C</h1>
+          <p class="description">Partly Cloudy</p>
+          <p class="details">Humidity: <span id="Humidity">65%</span> | Wind: <span id="Wind">12 km/h</span></p>
+        </div>
+        <div class="right">
+          <img src="https://cdn-icons-png.flaticon.com/512/164/164806.png" alt="jjj" class="weather-icon">
+        </div>
+      </div>
+
+      <section class="forecast-hourly">
+        <h3>Hourly Forecast</h3>
+        <div class="hourly-cards">
+          <div class="card active">
+            <p>Now</p>
+            <img src="" alt="">
+            <p id="now">28°</p>
+          </div>
+          <div class="card">
+            <p id="time1">13:00</p>
+            <img src="" alt="">
+            <p id="next1">27°</p>
+          </div>
+          <div class="card">
+            <p id="time2">14:00</p>
+            <img src="" alt="">
+            <p id="next2">26°</p>
+          </div>
+          <div class="card">
+            <p id="time3">15:00</p>
+            <img src="" alt="">
+            <p id="next3">25°</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="forecast-weekly">
+        <h3>Weekly Forecast</h3>
+        <div class="weekly-cards">
+          <div class="week-card">
+            <p id="day1">Monday</p>
+            <img src="" alt="">
+            <p id="maxmin1">27° / 21°</p>
+          </div>
+          <div class="week-card">
+            <p id="day2">Tuesday</p>
+            <img src="" alt="">
+            <p id="maxmin2">26° / 20°</p>
+          </div>
+          <div class="week-card">
+            <p id="day3">Wednesday</p>
+            <img src="" alt="">
+            <p id="maxmin3">24° / 19°</p>
+          </div>
+          <div class="week-card">
+            <p id="day4">Thursday</p>
+            <img src="" alt="">
+            <p id="maxmin4">29° / 22°</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
